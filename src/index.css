@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-mono: "Courier Prime", monospace;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-vintage-bg: #fdfcf0;
+  --color-vintage-card: #f9f9e6;
+  --color-vintage-border: #d1d8c1;
+  --color-vintage-accent-border: #94a187;
+  --color-vintage-primary: #5c6b50;
+  --color-vintage-secondary: #7a8a65;
+  --color-vintage-slate: #e5e5d1;
+}
+
+/* Custom retro textures and details */
+.vintage-paper {
+  background-color: #fdfcf0;
+  background-image: radial-gradient(#d1d8c1 0.75px, transparent 0.75px), radial-gradient(#d1d8c1 0.75px, #fdfcf0 0.75px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Aged border effects */
+.retro-border {
+  border: 2px solid #94a187;
+}
+
+.retro-border-thick {
+  border: 4px solid #5c6b50;
+}
+
+.retro-border-double {
+  border: 4px double #5c6b50;
+}
+
+.retro-shadow {
+  box-shadow: 4px 4px 0px 0px #5c6b50;
+}
+
+.retro-shadow-sm {
+  box-shadow: 2px 2px 0px 0px #94a187;
+}
+
+.retro-shadow-lg {
+  box-shadow: 8px 8px 0px 0px #5c6b50;
+}
+
+/* Custom scrollbar for vintage feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfcf0;
+  border-left: 1px solid #d1d8c1;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d8c1;
+  border: 2px solid #fdfcf0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a187;
+}
+

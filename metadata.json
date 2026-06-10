@@ -1,0 +1,6 @@
+{
+  "name": "Cursofast",
+  "description": "Plataforma de cursos online estilo vintage com área do aluno, emissão de certificado automático e sistema de pagamentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
